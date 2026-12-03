@@ -15,6 +15,14 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-03"
 license: MIT
+doi: "10.5281/zenodo.24768284"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24768285"
+    description: "Version v1.0.0 of the software (the version used in the paper)."
+  - type: doi
+    value: "10.5281/zenodo.24768284"
+    description: "All versions of the software (always resolves to the latest version)."
 repository-code: "https://github.com/supham-radar/Radioengineering_DE_NP_multistatic_code"
 abstract: "MATLAB R2019a code that reproduces all tables and figures of the paper: differential-evolution design of local thresholds with randomized Neyman-Pearson fusion for a distributed multistatic radar in dependent K-distributed clutter."
 keywords:
