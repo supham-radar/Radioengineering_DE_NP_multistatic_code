@@ -4,7 +4,7 @@ This package reproduces every numerical result of the paper: the design of the l
 
 Base MATLAB R2019a or later, no toolboxes, no compiled code. One entry point: `Run_Paper`.
 
-> **Citation.** If you use this code, please cite the paper and the archived code (DOI to be added: `10.5281/zenodo.XXXXXXX`). The license is MIT (file `LICENSE`).
+> **Citation.** If you use this code, please cite the paper and the archived code: Zenodo, DOI [10.5281/zenodo.24768285](https://doi.org/10.5281/zenodo.24768285) (version v1.0.0; the DOI of all versions is [10.5281/zenodo.24768284](https://doi.org/10.5281/zenodo.24768284)). The license is MIT (file `LICENSE`).
 >
 > **Status of this edition.** The self-test (`Run_Paper('test')`) and the trial run (`Run_Paper('smoke')`) are the first things to run on a new computer; see Section 1.
 
